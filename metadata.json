@@ -1,0 +1,6 @@
+{
+  "name": "SevaiFlow AI",
+  "description": "Government services, made simpler. An independent educational civic-tech prototype helping citizens understand public services, check fictional sample eligibility rules, prepare guided applications, manage simulated document checklists, and explore an officer review workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
